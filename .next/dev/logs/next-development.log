@@ -1,0 +1,892 @@
+[00:00:03.634] Server  LOG     
+[00:00:03.635] Server  LOG        We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+[00:00:03.635] Server  LOG        The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+[00:00:03.635] Server  LOG        	- include was updated to add '.next/dev/types/**/*.ts'
+[00:00:03.635] Server  LOG     
+[00:00:03.635] Server  LOG        The following mandatory changes were made to your tsconfig.json:
+
+[00:00:03.635] Server  LOG        	- jsx was set to react-jsx (next.js uses the React automatic runtime)
+[00:00:03.635] Server  LOG     
+[00:00:03.721] Server  LOG      ✓ Ready in 3.5s
+[00:00:06.098] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:06.557] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:06.557] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:06.557] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.0","sv":"0.1.3","ts":1764612709596}
+[00:02:45.131] Server  LOG      ✓ Compiled in 48ms
+[00:03:40.712] Server  LOG      ✓ Compiled in 43ms
+[00:04:01.648] Server  LOG      ✓ Compiled in 45ms
+[00:04:24.331] Server  LOG      ✓ Compiled in 41ms
+[00:04:43.836] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:04:44.064] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:04:44.064] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:04:44.064] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/#about color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/#about","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.0","sv":"0.1.3","ts":1764612987104}
+[00:04:50.860] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:04:51.094] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:04:51.094] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:04:51.094] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/#about color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/#about","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.0","sv":"0.1.3","ts":1764612994133}
+[00:06:18.038] Server  LOG      ✓ Compiled in 46ms
+[00:09:44.746] Server  LOG      ✓ Compiled in 48ms
+[00:10:20.939] Server  LOG      ✓ Compiled in 50ms
+[00:10:54.368] Server  LOG      ✓ Compiled in 34ms
+[00:10:55.711] Server  LOG      ✓ Compiled in 33ms
+[00:10:58.466] Server  LOG      ✓ Compiled in 34ms
+[00:13:04.067] Server  LOG      ✓ Compiled in 53ms
+[00:13:52.532] Server  LOG      ✓ Compiled in 34ms
+[00:14:02.924] Server  LOG      ✓ Compiled in 33ms
+[00:16:16.187] Server  LOG      ✓ Compiled in 47ms
+[00:16:17.007] Browser ERROR   ./components/sections/skills.tsx:16:14
+Parsing ecmascript source code failed
+  14 |     { icon: FaDatabase, name: "Databases", color: "text-orange-400" },
+  15 |     { icon: FaPython, name: "Python", color: "text-yellow-500" },
+> 16 |       {icon: }
+     |              ^
+  17 |   ]
+  18 |
+  19 |   const containerVariants = {
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./components/sections/skills.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/sections/skills.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:16:54.007] Browser ERROR   uncaughtError: ReferenceError: Fa is not defined
+[00:17:33.463] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:17:33.581] Server  ERROR   C:\Users\SRIRAM R\PycharmProjects\Sri portfolio\.next\dev\server\chunks\ssr\_45da6058._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:17:33.582] Server  ERROR    ⨯ ReferenceError: FaJava is not defined
+[00:17:33.590] Server  LOG      ✓ Compiled in 41ms
+[00:17:33.669] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:17:34.009] Browser ERROR   uncaughtError: ReferenceError: FaJava is not defined
+[00:19:28.812] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:19:28.950] Server  ERROR   C:\Users\SRIRAM R\PycharmProjects\Sri portfolio\.next\dev\server\chunks\ssr\_45da6058._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:19:28.950] Server  ERROR    ⨯ ReferenceError: faJava is not defined
+[00:19:28.957] Server  LOG      ✓ Compiled in 101ms
+[00:19:29.017] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:19:30.017] Browser ERROR   uncaughtError: ReferenceError: faJava is not defined
+[00:19:35.727] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:19:35.821] Server  ERROR   C:\Users\SRIRAM R\PycharmProjects\Sri portfolio\.next\dev\server\chunks\ssr\_45da6058._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:19:35.821] Server  ERROR    ⨯ ReferenceError: fa is not defined
+[00:19:35.827] Server  LOG      ✓ Compiled in 32ms
+[00:19:35.882] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:19:37.014] Browser ERROR   uncaughtError: ReferenceError: fa is not defined
+[00:20:07.955] Server  LOG      ✓ Compiled in 36ms
+[00:20:09.010] Browser ERROR   ./components/sections/skills.tsx:16:17
+Parsing ecmascript source code failed
+  14 |     { icon: FaDatabase, name: "Databases", color: "text-orange-400" },
+  15 |     { icon: FaPython, name: "Python", color: "text-yellow-500" },
+> 16 |       {icon: Fa Java, name: "JAVA", color: "text-orange-500"},
+     |                 ^^^^
+  17 |   ]
+  18 |
+  19 |   const containerVariants = {
+
+Expected ',', got 'Java'
+
+Import traces:
+  Client Component Browser:
+    ./components/sections/skills.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/sections/skills.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:20:50.177] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:20:50.370] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:20:51.021] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:20:51.021] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:20:51.021] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/#projects color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/#projects","sdkn":"@vercel/analytics/next","sdkv":"1.6.0","sv":"0.1.3","ts":1764613953685}
+[00:23:31.336] Server  LOG      ✓ Compiled in 44ms
+[00:24:07.089] Server  LOG      ✓ Compiled in 35ms
+[00:24:31.348] Server  ERROR    ⨯ ./app/page.tsx:9:1
+Module not found: Can't resolve '@/components/sections/testimonials'
+   7 | import Skills from "@/components/sections/skills"
+   8 | import Projects from "@/components/sections/projects"
+>  9 | import Testimonials from "@/components/sections/testimonials"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import Contact from "@/components/sections/contact"
+  11 | import Footer from "@/components/footer"
+  12 |
+
+Import map: aliased to relative './components/sections/testimonials' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:24:31.349] Server  ERROR    ⨯ ./app/page.tsx:9:1
+Module not found: Can't resolve '@/components/sections/testimonials'
+   7 | import Skills from "@/components/sections/skills"
+   8 | import Projects from "@/components/sections/projects"
+>  9 | import Testimonials from "@/components/sections/testimonials"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import Contact from "@/components/sections/contact"
+  11 | import Footer from "@/components/footer"
+  12 |
+
+Import map: aliased to relative './components/sections/testimonials' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:24:31.350] Server  ERROR    ⨯ ./app/page.tsx:9:1
+Module not found: Can't resolve '@/components/sections/testimonials'
+   7 | import Skills from "@/components/sections/skills"
+   8 | import Projects from "@/components/sections/projects"
+>  9 | import Testimonials from "@/components/sections/testimonials"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import Contact from "@/components/sections/contact"
+  11 | import Footer from "@/components/footer"
+  12 |
+
+Import map: aliased to relative './components/sections/testimonials' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:24:31.351] Server  ERROR    ⨯ ./app/page.tsx:9:1
+Module not found: Can't resolve '@/components/sections/testimonials'
+   7 | import Skills from "@/components/sections/skills"
+   8 | import Projects from "@/components/sections/projects"
+>  9 | import Testimonials from "@/components/sections/testimonials"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import Contact from "@/components/sections/contact"
+  11 | import Footer from "@/components/footer"
+  12 |
+
+Import map: aliased to relative './components/sections/testimonials' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:24:31.352] Server  ERROR    ⨯ ./app/page.tsx:9:1
+Module not found: Can't resolve '@/components/sections/testimonials'
+   7 | import Skills from "@/components/sections/skills"
+   8 | import Projects from "@/components/sections/projects"
+>  9 | import Testimonials from "@/components/sections/testimonials"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import Contact from "@/components/sections/contact"
+  11 | import Footer from "@/components/footer"
+  12 |
+
+Import map: aliased to relative './components/sections/testimonials' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:24:31.353] Server  ERROR    ⨯ ./app/page.tsx:9:1
+Module not found: Can't resolve '@/components/sections/testimonials'
+   7 | import Skills from "@/components/sections/skills"
+   8 | import Projects from "@/components/sections/projects"
+>  9 | import Testimonials from "@/components/sections/testimonials"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import Contact from "@/components/sections/contact"
+  11 | import Footer from "@/components/footer"
+  12 |
+
+Import map: aliased to relative './components/sections/testimonials' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:24:31.353] Server  ERROR    ⨯ ./app/page.tsx:9:1
+Module not found: Can't resolve '@/components/sections/testimonials'
+   7 | import Skills from "@/components/sections/skills"
+   8 | import Projects from "@/components/sections/projects"
+>  9 | import Testimonials from "@/components/sections/testimonials"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import Contact from "@/components/sections/contact"
+  11 | import Footer from "@/components/footer"
+  12 |
+
+Import map: aliased to relative './components/sections/testimonials' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:24:31.354] Server  ERROR    ⨯ ./app/page.tsx:9:1
+Module not found: Can't resolve '@/components/sections/testimonials'
+   7 | import Skills from "@/components/sections/skills"
+   8 | import Projects from "@/components/sections/projects"
+>  9 | import Testimonials from "@/components/sections/testimonials"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import Contact from "@/components/sections/contact"
+  11 | import Footer from "@/components/footer"
+  12 |
+
+Import map: aliased to relative './components/sections/testimonials' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:24:31.355] Server  ERROR    ⨯ ./app/page.tsx:9:1
+Module not found: Can't resolve '@/components/sections/testimonials'
+   7 | import Skills from "@/components/sections/skills"
+   8 | import Projects from "@/components/sections/projects"
+>  9 | import Testimonials from "@/components/sections/testimonials"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import Contact from "@/components/sections/contact"
+  11 | import Footer from "@/components/footer"
+  12 |
+
+Import map: aliased to relative './components/sections/testimonials' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:24:31.355] Server  ERROR    ⨯ ./app/page.tsx:9:1
+Module not found: Can't resolve '@/components/sections/testimonials'
+   7 | import Skills from "@/components/sections/skills"
+   8 | import Projects from "@/components/sections/projects"
+>  9 | import Testimonials from "@/components/sections/testimonials"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import Contact from "@/components/sections/contact"
+  11 | import Footer from "@/components/footer"
+  12 |
+
+Import map: aliased to relative './components/sections/testimonials' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:24:31.356] Server  ERROR    ⨯ ./app/page.tsx:9:1
+Module not found: Can't resolve '@/components/sections/testimonials'
+   7 | import Skills from "@/components/sections/skills"
+   8 | import Projects from "@/components/sections/projects"
+>  9 | import Testimonials from "@/components/sections/testimonials"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import Contact from "@/components/sections/contact"
+  11 | import Footer from "@/components/footer"
+  12 |
+
+Import map: aliased to relative './components/sections/testimonials' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:24:31.357] Server  ERROR    ⨯ ./app/page.tsx:9:1
+Module not found: Can't resolve '@/components/sections/testimonials'
+   7 | import Skills from "@/components/sections/skills"
+   8 | import Projects from "@/components/sections/projects"
+>  9 | import Testimonials from "@/components/sections/testimonials"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import Contact from "@/components/sections/contact"
+  11 | import Footer from "@/components/footer"
+  12 |
+
+Import map: aliased to relative './components/sections/testimonials' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:24:31.358] Server  ERROR    ⨯ ./app/page.tsx:9:1
+Module not found: Can't resolve '@/components/sections/testimonials'
+   7 | import Skills from "@/components/sections/skills"
+   8 | import Projects from "@/components/sections/projects"
+>  9 | import Testimonials from "@/components/sections/testimonials"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import Contact from "@/components/sections/contact"
+  11 | import Footer from "@/components/footer"
+  12 |
+
+Import map: aliased to relative './components/sections/testimonials' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:24:31.359] Server  ERROR    ⨯ ./app/page.tsx:9:1
+Module not found: Can't resolve '@/components/sections/testimonials'
+   7 | import Skills from "@/components/sections/skills"
+   8 | import Projects from "@/components/sections/projects"
+>  9 | import Testimonials from "@/components/sections/testimonials"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import Contact from "@/components/sections/contact"
+  11 | import Footer from "@/components/footer"
+  12 |
+
+Import map: aliased to relative './components/sections/testimonials' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:24:31.359] Server  ERROR    ⨯ ./app/page.tsx:9:1
+Module not found: Can't resolve '@/components/sections/testimonials'
+   7 | import Skills from "@/components/sections/skills"
+   8 | import Projects from "@/components/sections/projects"
+>  9 | import Testimonials from "@/components/sections/testimonials"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import Contact from "@/components/sections/contact"
+  11 | import Footer from "@/components/footer"
+  12 |
+
+Import map: aliased to relative './components/sections/testimonials' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:24:31.361] Server  ERROR    ⨯ ./app/page.tsx:9:1
+Module not found: Can't resolve '@/components/sections/testimonials'
+   7 | import Skills from "@/components/sections/skills"
+   8 | import Projects from "@/components/sections/projects"
+>  9 | import Testimonials from "@/components/sections/testimonials"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import Contact from "@/components/sections/contact"
+  11 | import Footer from "@/components/footer"
+  12 |
+
+Import map: aliased to relative './components/sections/testimonials' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:24:31.361] Server  ERROR    ⨯ ./app/page.tsx:9:1
+Module not found: Can't resolve '@/components/sections/testimonials'
+   7 | import Skills from "@/components/sections/skills"
+   8 | import Projects from "@/components/sections/projects"
+>  9 | import Testimonials from "@/components/sections/testimonials"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import Contact from "@/components/sections/contact"
+  11 | import Footer from "@/components/footer"
+  12 |
+
+Import map: aliased to relative './components/sections/testimonials' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:24:31.362] Server  ERROR    ⨯ ./app/page.tsx:9:1
+Module not found: Can't resolve '@/components/sections/testimonials'
+   7 | import Skills from "@/components/sections/skills"
+   8 | import Projects from "@/components/sections/projects"
+>  9 | import Testimonials from "@/components/sections/testimonials"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import Contact from "@/components/sections/contact"
+  11 | import Footer from "@/components/footer"
+  12 |
+
+Import map: aliased to relative './components/sections/testimonials' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:24:31.363] Server  ERROR    ⨯ ./app/page.tsx:9:1
+Module not found: Can't resolve '@/components/sections/testimonials'
+   7 | import Skills from "@/components/sections/skills"
+   8 | import Projects from "@/components/sections/projects"
+>  9 | import Testimonials from "@/components/sections/testimonials"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import Contact from "@/components/sections/contact"
+  11 | import Footer from "@/components/footer"
+  12 |
+
+Import map: aliased to relative './components/sections/testimonials' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:24:31.363] Server  ERROR    ⨯ ./app/page.tsx:9:1
+Module not found: Can't resolve '@/components/sections/testimonials'
+   7 | import Skills from "@/components/sections/skills"
+   8 | import Projects from "@/components/sections/projects"
+>  9 | import Testimonials from "@/components/sections/testimonials"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import Contact from "@/components/sections/contact"
+  11 | import Footer from "@/components/footer"
+  12 |
+
+Import map: aliased to relative './components/sections/testimonials' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:24:31.364] Server  ERROR    ⨯ ./app/page.tsx:9:1
+Module not found: Can't resolve '@/components/sections/testimonials'
+   7 | import Skills from "@/components/sections/skills"
+   8 | import Projects from "@/components/sections/projects"
+>  9 | import Testimonials from "@/components/sections/testimonials"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import Contact from "@/components/sections/contact"
+  11 | import Footer from "@/components/footer"
+  12 |
+
+Import map: aliased to relative './components/sections/testimonials' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:24:31.364] Server  ERROR    ⨯ ./app/page.tsx:9:1
+Module not found: Can't resolve '@/components/sections/testimonials'
+   7 | import Skills from "@/components/sections/skills"
+   8 | import Projects from "@/components/sections/projects"
+>  9 | import Testimonials from "@/components/sections/testimonials"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import Contact from "@/components/sections/contact"
+  11 | import Footer from "@/components/footer"
+  12 |
+
+Import map: aliased to relative './components/sections/testimonials' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:24:31.366] Server  ERROR    ⨯ ./app/page.tsx:9:1
+Module not found: Can't resolve '@/components/sections/testimonials'
+   7 | import Skills from "@/components/sections/skills"
+   8 | import Projects from "@/components/sections/projects"
+>  9 | import Testimonials from "@/components/sections/testimonials"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import Contact from "@/components/sections/contact"
+  11 | import Footer from "@/components/footer"
+  12 |
+
+Import map: aliased to relative './components/sections/testimonials' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:24:31.367] Server  ERROR    ⨯ ./app/page.tsx:9:1
+Module not found: Can't resolve '@/components/sections/testimonials'
+   7 | import Skills from "@/components/sections/skills"
+   8 | import Projects from "@/components/sections/projects"
+>  9 | import Testimonials from "@/components/sections/testimonials"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import Contact from "@/components/sections/contact"
+  11 | import Footer from "@/components/footer"
+  12 |
+
+Import map: aliased to relative './components/sections/testimonials' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:24:31.368] Server  ERROR    ⨯ ./app/page.tsx:9:1
+Module not found: Can't resolve '@/components/sections/testimonials'
+   7 | import Skills from "@/components/sections/skills"
+   8 | import Projects from "@/components/sections/projects"
+>  9 | import Testimonials from "@/components/sections/testimonials"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import Contact from "@/components/sections/contact"
+  11 | import Footer from "@/components/footer"
+  12 |
+
+Import map: aliased to relative './components/sections/testimonials' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:24:31.368] Server  ERROR    ⨯ ./app/page.tsx:9:1
+Module not found: Can't resolve '@/components/sections/testimonials'
+   7 | import Skills from "@/components/sections/skills"
+   8 | import Projects from "@/components/sections/projects"
+>  9 | import Testimonials from "@/components/sections/testimonials"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import Contact from "@/components/sections/contact"
+  11 | import Footer from "@/components/footer"
+  12 |
+
+Import map: aliased to relative './components/sections/testimonials' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:24:31.369] Server  ERROR    ⨯ ./app/page.tsx:9:1
+Module not found: Can't resolve '@/components/sections/testimonials'
+   7 | import Skills from "@/components/sections/skills"
+   8 | import Projects from "@/components/sections/projects"
+>  9 | import Testimonials from "@/components/sections/testimonials"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import Contact from "@/components/sections/contact"
+  11 | import Footer from "@/components/footer"
+  12 |
+
+Import map: aliased to relative './components/sections/testimonials' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:24:31.369] Server  ERROR    ⨯ ./app/page.tsx:9:1
+Module not found: Can't resolve '@/components/sections/testimonials'
+   7 | import Skills from "@/components/sections/skills"
+   8 | import Projects from "@/components/sections/projects"
+>  9 | import Testimonials from "@/components/sections/testimonials"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import Contact from "@/components/sections/contact"
+  11 | import Footer from "@/components/footer"
+  12 |
+
+Import map: aliased to relative './components/sections/testimonials' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:24:31.381] Server  LOG      ✓ Compiled in 47ms
+[00:24:32.010] Browser ERROR   ./app/page.tsx:9:1
+Module not found: Can't resolve '@/components/sections/testimonials'
+   7 | import Skills from "@/components/sections/skills"
+   8 | import Projects from "@/components/sections/projects"
+>  9 | import Testimonials from "@/components/sections/testimonials"
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import Contact from "@/components/sections/contact"
+  11 | import Footer from "@/components/footer"
+  12 |
+
+Import map: aliased to relative './components/sections/testimonials' inside of [project]/
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:26:09.592] Server  LOG      ✓ Compiled in 46ms
+[00:26:12.614] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:26:12.840] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:26:12.840] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:26:12.840] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/#projects color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/#projects","sdkn":"@vercel/analytics/next","sdkv":"1.6.0","sv":"0.1.3","ts":1764614275878}
+[00:26:40.991] Server  LOG      ✓ Compiled in 41ms
+[00:28:38.692] Server  LOG      ✓ Compiled in 52ms
+[00:28:58.321] Server  LOG      ✓ Compiled in 48ms
+[00:29:51.225] Server  LOG      ✓ Compiled in 34ms
+[00:31:21.681] Server  LOG      ✓ Compiled in 34ms
+[00:31:28.980] Server  LOG      ✓ Compiled in 36ms
+[00:32:05.140] Server  LOG      ✓ Compiled in 33ms
+[00:32:19.473] Server  LOG      ✓ Compiled in 32ms
+[00:32:28.121] Server  LOG      ✓ Compiled in 39ms
+[00:32:52.568] Server  LOG      ✓ Compiled in 39ms
+[00:33:23.289] Server  LOG      ✓ Compiled in 45ms
+[00:33:47.109] Server  LOG      ✓ Compiled in 36ms
+[00:33:53.842] Server  LOG      ✓ Compiled in 43ms
+[00:34:01.660] Server  LOG      ✓ Compiled in 37ms
+[00:35:03.567] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:35:03.799] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:35:03.799] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:35:03.799] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/#Customers color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/#Customers","sdkn":"@vercel/analytics/next","sdkv":"1.6.0","sv":"0.1.3","ts":1764614806836}
+[00:36:32.223] Server  LOG      ✓ Compiled in 33ms
+[00:41:09.480] Server  LOG      ✓ Compiled in 34ms
+[00:41:51.233] Server  LOG      ✓ Compiled in 38ms
+[00:43:05.952] Server  LOG      ✓ Compiled in 41ms
+[00:44:16.646] Server  LOG      ✓ Compiled in 34ms
+[00:44:38.639] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:44:38.856] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:44:38.856] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:44:38.856] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/#projects color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/#projects","sdkn":"@vercel/analytics/next","sdkv":"1.6.0","sv":"0.1.3","ts":1764615381892}
+[00:44:41.406] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:44:41.512] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:44:41.512] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/www.linkedin.com/in/sriram-r-59024b328","route":"/www.linkedin.com/in/sriram-r-59024b328"}
+[00:44:41.512] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/www.linkedin.com/in/sriram-r-59024b328 color: rgb(120, 120, 120) color: inherit {"dp":"/www.linkedin.com/in/sriram-r-59024b328","o":"http://localhost:3000/www.linkedin.com/in/sriram-r-59024b328","sdkn":"@vercel/analytics/next","sdkv":"1.6.0","sv":"0.1.3","ts":1764615384552}
+[00:44:47.372] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:44:47.488] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:44:47.488] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/www.linkedin.com/in/sriram-r-59024b328","route":"/www.linkedin.com/in/sriram-r-59024b328"}
+[00:44:47.488] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/www.linkedin.com/in/sriram-r-59024b328 color: rgb(120, 120, 120) color: inherit {"dp":"/www.linkedin.com/in/sriram-r-59024b328","o":"http://localhost:3000/www.linkedin.com/in/sriram-r-59024b328","sdkn":"@vercel/analytics/next","sdkv":"1.6.0","sv":"0.1.3","ts":1764615390518}
+[00:44:58.760] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:44:58.870] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:44:58.870] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/www.linkedin.com/in/sriram-r-59024b328","route":"/www.linkedin.com/in/sriram-r-59024b328"}
+[00:44:58.870] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/www.linkedin.com/in/sriram-r-59024b328 color: rgb(120, 120, 120) color: inherit {"dp":"/www.linkedin.com/in/sriram-r-59024b328","o":"http://localhost:3000/www.linkedin.com/in/sriram-r-59024b328","sdkn":"@vercel/analytics/next","sdkv":"1.6.0","sv":"0.1.3","ts":1764615401907}
+[00:45:00.154] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:45:00.384] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:45:00.384] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:45:00.384] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/#projects color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/#projects","sdkn":"@vercel/analytics/next","sdkv":"1.6.0","sv":"0.1.3","ts":1764615403420}
+[00:45:10.221] Server  LOG      ✓ Compiled in 48ms
+[00:48:04.355] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:48:04.473] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:48:04.473] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/www.linkedin.com/in/sriram-r-59024b328","route":"/www.linkedin.com/in/sriram-r-59024b328"}
+[00:48:04.473] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/www.linkedin.com/in/sriram-r-59024b328 color: rgb(120, 120, 120) color: inherit {"dp":"/www.linkedin.com/in/sriram-r-59024b328","o":"http://localhost:3000/www.linkedin.com/in/sriram-r-59024b328","sdkn":"@vercel/analytics/next","sdkv":"1.6.0","sv":"0.1.3","ts":1764615587513}
+[00:48:07.751] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:48:07.862] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:48:07.862] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/www.linkedin.com/in/sriram-r-59024b328","route":"/www.linkedin.com/in/sriram-r-59024b328"}
+[00:48:07.862] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/www.linkedin.com/in/sriram-r-59024b328 color: rgb(120, 120, 120) color: inherit {"dp":"/www.linkedin.com/in/sriram-r-59024b328","o":"http://localhost:3000/www.linkedin.com/in/sriram-r-59024b328","sdkn":"@vercel/analytics/next","sdkv":"1.6.0","sv":"0.1.3","ts":1764615590898}
+[00:48:43.671] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:48:43.901] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:48:43.901] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:48:43.901] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/#www.linkedin.com/in/sriram-r-59024b328 color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/#www.linkedin.com/in/sriram-r-59024b328","sdkn":"@vercel/analytics/next","sdkv":"1.6.0","sv":"0.1.3","ts":1764615626940}
